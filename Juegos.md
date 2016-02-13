@@ -1,0 +1,3 @@
+los juegos representaran las distintas habilidades que el niño va a adquirir y poseerá niveles de juegos para esta habilidad que consisten en distintas configuraciones del mismo juego para que así adquiera mas destreza con la habilidad
+
+tiene un nivel por encima de abstracción que son las categorias. distintos juegos pueden pertenecer a la misma categoria, quiere decir que van enfocados a un nivel de conocimiento general
