@@ -12,3 +12,12 @@ los niveles van a almacenar de alguna manera los valores de configuración. Aun 
 # Dependencia de juegos
 
 La dependencia de juegos se representa en una tabla () en la cual se define que juego depende de cual y por lo tanto solo se deben mostrar los juegos por defecto y los que hayan sido habilitados tras ganar los juegos que depende
+
+`CREATE TABLE `game_level` (
+	`code`	INTEGER PRIMARY KEY AUTOINCREMENT,
+	`id_game`	INTEGER NOT NULL,
+	`level`	INTEGER NOT NULL,
+	`configuration`	TEXT
+);`
+
+
