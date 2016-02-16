@@ -5,6 +5,10 @@ tiene un nivel por encima de abstracción que son las categorías. distintos jue
 un juego no es completado hasta que sus niveles no han sido completados
 
 
-## Niveles
+# Niveles
 
 los niveles van a almacenar de alguna manera los valores de configuración. Aun no esta definido como vendrán, y como varían dependiendo del juego. podría ser usar xmls y alguna clase padre que se encargue de leer los xml y guardarlos en diccionarios, que cada juego sepa que debe leer y los solicita del diccionario
+
+# Dependencia de juegos
+
+La dependencia de juegos se representa en una tabla () en la cual se define que juego depende de cual y por lo tanto solo se deben mostrar los juegos por defecto y los que hayan sido habilitados tras ganar los juegos que depende
