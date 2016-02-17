@@ -9,6 +9,14 @@ un juego no es completado hasta que sus niveles no han sido completados
 
 los niveles van a almacenar de alguna manera los valores de configuración. Aun no esta definido como vendrán, y como varían dependiendo del juego. podría ser usar xmls y alguna clase padre que se encargue de leer los xml y guardarlos en diccionarios, que cada juego sepa que debe leer y los solicita del diccionario
 
+## Juegos desplegados
+
+Son los juegos que se le muestran al usuario, las condiciones son:
+-que sea un juego por defecto`game`
+-que el usuario haya completado el nivel del juego indicado en la tabla 
+-que este registrado en la tabla de juegos pasados
+
+
 # Dependencia de juegos
 
 La dependencia de juegos se representa en una tabla () en la cual se define que juego depende de cual y por lo tanto solo se deben mostrar los juegos por defecto y los que hayan sido habilitados tras ganar los juegos que depende
