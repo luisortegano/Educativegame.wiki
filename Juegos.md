@@ -28,3 +28,6 @@ La dependencia de juegos se representa en una tabla () en la cual se define que 
 );`
 
 `id_game` es el identificador del juego predecesor e `id_dependent_game` es el juego dependiente, el que se habilitara de superar el `id_game`
+
+# Carga de Juegos
+Los juegos van a disponer de una pila en la cual podran guardar sus configuraciones deseadas para que sean adquiridas por el juego cuando sea cargado. Esta pila va a aceptar cargar los valores de un xml que presente el formato Propiedad > Valor
