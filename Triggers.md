@@ -2,14 +2,14 @@
 
 Inserta el juego 
 
-`create trigger LR_next_level  AFTER INSERT ON level_results
+`CREATE TRIGGER LR_next_level  AFTER INSERT ON level_results
 WHEN EXISTS ( 
 		select * 
 		from game_level 
 		where 
 			game_level.id_game = (select id_game from game_level join level_results on game_level.code=level_results.level_code and level_results.level_code = NEW.level_code) 
 			and game_level.level = (select game_level.level+1 from game_level join level_results on game_level.code=level_results.level_code and level_results.level_code = NEW.level_code)
-	)
+	) AND NEW.win = 1
 BEGIN
 	insert into game_level_user (id_user,game_level_code) 
 	select NEW.id_user , (select game_level.code from game_level where (game_level.id_game||'-'||game_level.level) like (select id_game|| '-' || (level+1)  from game_level where game_level.code = NEW.level_code))
@@ -18,8 +18,8 @@ END`
 
 # LR_next_game
 
-`create trigger LR_next_game AFTER INSERT ON level_results
-WHEN EXISTS ( select * from game_level join game on game.id = game_level.id_game where code = NEW.level_code and game_level.level = game.level_code_pass )
+`CREATE TRIGGER LR_next_game AFTER INSERT ON level_results
+WHEN EXISTS ( select * from game_level join game on game.id = game_level.id_game where code = NEW.level_code and game_level.level = game.level_code_pass ) AND NEW.win = 1
 BEGIN
 	insert into enabled_game_user  select NEW.id_user as id_user, to_reveal.id_game from 
 	(
