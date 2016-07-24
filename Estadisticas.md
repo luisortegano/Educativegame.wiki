@@ -30,6 +30,6 @@ La tabla de llamara `Reports` y tendrá los siguientes elemento
 
 ## 3. Opciones
 
-Las opciones se encuentran definidas en el mismo 
+Las opciones se encuentran definidas en el mismo Prefab que define el Reporte del lado de Unity
 
 
